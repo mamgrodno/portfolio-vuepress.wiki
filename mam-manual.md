@@ -40,3 +40,21 @@
 Для жирноты используйте `font-weight: 500;` где 100 самый тонкий и 900 самый жирный
 
 `<span style="color: red; font-size: 3rem; font-weight: 900">Большой мегажирный текст красного цвета </span>`
+
+---
+
+### Панорамы
+1. Создаете новую панораму
+2. В тексте страницы вставить этот код
+```
+<div>
+<h2>
+    <!-- пишите описание тут -->
+    описание
+</h2>
+<iframe src="https://hi360v.com/other/painters/jagminas/" frameborder="0" scrolling="no" style="height: 80vh; width: 80%; margin: 0 10vw" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
+</div>
+```
+3. Зайти на этот линк `http://hi360v.com/other/painters/` и нажать на нужного художника
+4. Скопировать и вставить линк в `iframe` как в примере кода
+5. Поменять в ссылке `http` на `https`
