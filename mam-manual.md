@@ -3,13 +3,8 @@
 ### Галереи картинок
 ```
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));"> 
-
 <!-- ссылки на картинки формата HTML вставить под этой надписью --> 
-
-
 <a href="https://i.imgur.com/AG2Bexp.jpg" target="_blank"><img src="https://i.imgur.com/AG2Bexp.jpg" title="source: imgur.com" /></a>
-
-
 </div>
 ```
 `https://i.imgur.com/AG2Bexp.jpg` прямая ссылка на саму картинку, ее можно найти в imgur нажав на картинку, ссылка которая Direct Link
@@ -21,7 +16,7 @@
 ---
 ### Видео с ютуба
 ```
-<iframe class="youtube" src="https://www.youtube.com/embed/XFUlfu8WMt4">
+<div><iframe class="youtube" src="https://www.youtube.com/embed/XFUlfu8WMt4"></div>
 ```
 Тут нужно только поменять ID`XFUlfu8WMt4` видео на тот что надо
 
