@@ -21,7 +21,7 @@
 ---
 ### Видео с ютуба
 ```
-<iframe style="width: 70vw; height: 80vh; margin: 0 15vw;" src="https://www.youtube.com/embed/XFUlfu8WMt4">
+<div><iframe style="width: 70vw; height: 80vh; margin: 0 15vw;" src="https://www.youtube.com/embed/XFUlfu8WMt4"></div>
 ```
 Тут нужно только поменять ID`XFUlfu8WMt4` видео на тот что надо
 
